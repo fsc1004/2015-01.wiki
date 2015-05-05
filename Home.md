@@ -1,4 +1,4 @@
-# Bem vindo ao wiki do curso FSC1004 de 2015-01
+# Wiki - Curso FSC1004 de 2015-01
 
 ***
 Atividade para estudo
