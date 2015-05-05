@@ -24,11 +24,12 @@ Construa um novo programa, utilizando a estrutura de repetição **DO...ENDDO** 
 
 Resultados:
 
-| raio (r) | Área (4 * pi * r ** 2) | Volume (4/3 * pi * r ** 3)
+| raio (r) | Área (4 * pi * r ** 2) | Volume (4/3 * pi * r ** 3) |
 |--|--|--|
-|--|--|--|
-|--|--|--|
+|a|a|a|
+|a|a|a|
 
+---
 
 
 
