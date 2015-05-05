@@ -1,7 +1,7 @@
 # Wiki - Curso FSC1004 de 2015-01
+---
 
-***
-Atividade para estudo
+**Atividade para estudo**
 
 Dado o seguinte código em Fortran que calcula a área de um círculo:
 
