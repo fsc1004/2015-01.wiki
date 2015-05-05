@@ -20,7 +20,7 @@ print*, 'Area: ', area
 enddo program circulo
 ```
 
-Construa um novo programa, utilizando a estrutura de repetição `DO...ENDDO` que calcule 10 vezes o valor da Área e o valor do Volume de uma esfera com raio variando de 0.01 cm a cada iteração (laço).
+Construa um novo programa, utilizando a estrutura de repetição `DO...ENDDO` que repita 10 vezes o valor da Área e o valor do Volume de uma esfera com raio variando de 0.01 cm a cada iteração (laço).
 
 Resultados: **Para um raio digitado r = 1.0**
 
