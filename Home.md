@@ -38,7 +38,7 @@ Resultados: **Para um raio digitado r = 1.0**
 |   1.09999990     |   14.9301033     |   5.42460394     | 
 
 ---
-*Obs: Esses resultados são apenas para você comparar com os seus (caso o raio dado seja 1) para ter certeza
+*Obs: Esses resultados são apenas para você comparar com os seus [caso o valor raio (r) dado seja 1.0] para ter certeza
 de que seu programa está efetuando os cálculos da maneira correta.*
 
 
