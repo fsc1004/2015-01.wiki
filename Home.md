@@ -1,7 +1,7 @@
 # Wiki - Curso FSC1004 de 2015-01
 ---
 
-**Atividade para estudo** *Não é para entregar, é para estudar para a prova*
+**Atividade para estudo** - *Não é para entregar, é para estudar para a prova*
 
 Dado o seguinte código em Fortran que calcula a área de um círculo:
 
